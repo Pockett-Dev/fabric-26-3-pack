@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "version": "1.13.18",
-  "tag": "featherweight-prism-v1.13.18-3000968a1bf9",
-  "published_at": "2026-12-15T06:31:22Z",
-  "asset": 883680092,
-  "sha256": "3000968a1bf946240656a26ae6b7671206aa06d9793b5a9b3a276979adc02855",
-  "size": 55854039,
-  "notes": "Quick sync is the default in Server > Compare mods. Review differences by mod or compare individual builds, then download selected server mods or upload selected pack mods. Downloads support local undo and pause automatic publishing. Uploads to a running server require restart confirmation.\n\nCompatible installations keep their Minecraft engine and sign-in configuration. Fresh installs use a credential-free engine and need an authorized Microsoft application ID for sign-in."
+  "version": "1.13.19",
+  "tag": "featherweight-prism-v1.13.19-2773aed8334a",
+  "published_at": "2026-12-15T06:44:58Z",
+  "asset": 883727802,
+  "sha256": "2773aed8334a5f371344662521f86480dc2ed1e5c26359428b6eaa9196dcd0d1",
+  "size": 55934094,
+  "notes": "Launcher errors now include next steps in the notification bar and Activity tray. Blocked team releases open the right pack for sync, draft review, permission checks or preserving local edits. Common connection and server issues link to their controls. Click an error to read or copy its full details.\n\nCompatible installations keep their Minecraft engine and sign-in configuration. Fresh installs use a credential-free engine and need an authorized Microsoft application ID for sign-in."
 }
