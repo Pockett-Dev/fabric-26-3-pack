@@ -1,1 +1,10 @@
-{"asset":877897427,"format":1,"notes":"Featherweight now checks for launcher updates while open. Choose Update and reopen to download, verify, and install the new version. Your current window stays open until the replacement confirms startup. You can also reopen later.\n\nCompatible native installations keep their Minecraft engine and sign-in configuration. New installations and upgrades from older engines use a credential-free engine that requires an authorized Microsoft application ID for sign-in.","published_at":"2026-12-14T04:59:05Z","sha256":"3d6de736975faab8b59d3a2dfbfb06e99f1ef14412c4f6ccc35383b4319fd31b","size":55729470,"tag":"featherweight-prism-v1.13.17-330a037237e0","version":"1.13.17"}
+{
+  "format": 1,
+  "version": "1.13.18",
+  "tag": "featherweight-prism-v1.13.18-3000968a1bf9",
+  "published_at": "2026-12-15T06:31:22Z",
+  "asset": 883680092,
+  "sha256": "3000968a1bf946240656a26ae6b7671206aa06d9793b5a9b3a276979adc02855",
+  "size": 55854039,
+  "notes": "Quick sync is the default in Server > Compare mods. Review differences by mod or compare individual builds, then download selected server mods or upload selected pack mods. Downloads support local undo and pause automatic publishing. Uploads to a running server require restart confirmation.\n\nCompatible installations keep their Minecraft engine and sign-in configuration. Fresh installs use a credential-free engine and need an authorized Microsoft application ID for sign-in."
+}
