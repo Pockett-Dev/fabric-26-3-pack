@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "version": "1.13.19",
-  "tag": "featherweight-prism-v1.13.19-2773aed8334a",
-  "published_at": "2026-12-15T06:44:58Z",
-  "asset": 883727802,
-  "sha256": "2773aed8334a5f371344662521f86480dc2ed1e5c26359428b6eaa9196dcd0d1",
-  "size": 55934094,
-  "notes": "Launcher errors now include next steps in the notification bar and Activity tray. Blocked team releases open the right pack for sync, draft review, permission checks or preserving local edits. Common connection and server issues link to their controls. Click an error to read or copy its full details.\n\nCompatible installations keep their Minecraft engine and sign-in configuration. Fresh installs use a credential-free engine and need an authorized Microsoft application ID for sign-in."
+  "version": "1.13.20",
+  "tag": "featherweight-prism-v1.13.20-3156ec84049a",
+  "published_at": "2026-12-15T19:44:35Z",
+  "asset": 886829531,
+  "sha256": "3156ec84049a26d2e2f90a273a655308edce564c7ce060b008eecbf8d5bd5323",
+  "size": 55925338,
+  "notes": "Pack owners can share a saved SSH login with individual teammates. Request access from Server or Pack team, verify the device code and review the shared server before linking. Access is checked on every connection. Revoke in Pack team and rotate the server password to invalidate any copies.\n\nCompatible installations keep their Minecraft engine and sign-in configuration. Fresh installs use a credential-free engine and need an authorized Microsoft application ID for sign-in."
 }
