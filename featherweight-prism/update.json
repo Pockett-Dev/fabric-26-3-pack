@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "version": "1.13.20",
-  "tag": "featherweight-prism-v1.13.20-3156ec84049a",
-  "published_at": "2026-12-15T19:44:35Z",
-  "asset": 886829531,
-  "sha256": "3156ec84049a26d2e2f90a273a655308edce564c7ce060b008eecbf8d5bd5323",
-  "size": 55925338,
-  "notes": "Pack owners can share a saved SSH login with individual teammates. Request access from Server or Pack team, verify the device code and review the shared server before linking. Access is checked on every connection. Revoke in Pack team and rotate the server password to invalidate any copies.\n\nCompatible installations keep their Minecraft engine and sign-in configuration. Fresh installs use a credential-free engine and need an authorized Microsoft application ID for sign-in."
+  "version": "1.13.21",
+  "tag": "featherweight-prism-v1.13.21-56c81cc12145",
+  "published_at": "2026-12-15T20:00:03Z",
+  "asset": 886887529,
+  "sha256": "56c81cc121455b1d139e507225515d09cfe263a2123153b04853d65ab79c94de",
+  "size": 55994568,
+  "notes": "Owners can enable automatic SSH sharing for current and future publishers under Server > Team SSH access. Only enable this for trusted publishers and a trusted Friends service. The first device receives the full account login. A replacement PC requires approval. Demotion stops automatic grants. Rotate the server password to invalidate copies.\n\nCompatible installations keep their Minecraft engine and sign-in configuration. Fresh installs use a credential-free engine and need an authorized Microsoft application ID for sign-in."
 }
