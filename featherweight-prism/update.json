@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "version": "1.13.23",
-  "tag": "featherweight-prism-v1.13.23-3403eea25aeb",
-  "published_at": "2026-12-16T00:07:10Z",
-  "asset": 887789907,
-  "sha256": "3403eea25aeb6193ff7237dad24479007f20a16b146a041278b0f796aab7e280",
-  "size": 56688942,
-  "notes": "Guided sync detects local edits, lets you choose files for review and resolves overlapping changes. Find Server under Share and content types under Filters. Back and Forward stay in place. Exit from the sidebar or reopen Featherweight to restore its window.\n\nCompatible installations keep their Minecraft engine and sign-in configuration. Fresh installs use a credential-free engine and need an authorized Microsoft application ID for sign-in."
+  "version": "1.13.24",
+  "tag": "featherweight-prism-v1.13.24-129c4d1b9918",
+  "published_at": "2026-12-16T00:18:13Z",
+  "asset": 887825463,
+  "sha256": "129c4d1b991895a593cf7d1ad6ec96affcffd8ee25f777c91b23720d94b524e4",
+  "size": 56656755,
+  "notes": "Team publishing now follows one GitHub repository, pack ID and visibility. Publishers without GitHub write access can request a release from the owner in Share > Team. Owners review requests in Activity.\n\nCompatible installations keep their Minecraft engine and sign-in configuration. Fresh installs use a credential-free engine and need an authorized Microsoft application ID for sign-in."
 }
