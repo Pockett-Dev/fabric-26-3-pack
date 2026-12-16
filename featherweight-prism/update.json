@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "version": "1.13.26",
-  "tag": "featherweight-prism-v1.13.26-d8a1d151e755",
-  "published_at": "2026-12-16T00:39:34Z",
-  "asset": 887898484,
-  "sha256": "d8a1d151e755f6cf467fc1994409e5fd7d37c174a2771e3294bf283f526106b6",
-  "size": 56707130,
-  "notes": "Recover approved modpack versions in Share > Team > Versions. Compare against the current pack, install a separate test copy, or propose a restore as a new reviewed version. Existing versions remain available.\n\nCompatible installations keep their Minecraft engine and sign-in configuration. Fresh installs use a credential-free engine and need an authorized Microsoft application ID for sign-in."
+  "version": "1.13.27",
+  "tag": "featherweight-prism-v1.13.27-3ebb15469a01",
+  "published_at": "2026-12-16T00:49:48Z",
+  "asset": 887931542,
+  "sha256": "3ebb15469a01ff23d7d2126b0bbbda79990ee22230ddde24bfa4f634b5d2c328",
+  "size": 56691510,
+  "notes": "Submit team changes directly from Content or Team. Filter changed files, choose what to send and use automatic draft titles. Review drafts in their own tab. Changes to unselected files no longer block submission.\n\nCompatible installations keep their Minecraft engine and sign-in configuration. Fresh installs use a credential-free engine and need an authorized Microsoft application ID for sign-in."
 }
