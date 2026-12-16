@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "version": "1.13.29",
-  "tag": "featherweight-prism-v1.13.29-217397a340c5",
-  "published_at": "2026-12-16T01:36:35Z",
-  "asset": 888090006,
-  "sha256": "217397a340c554963466f1ba6e6535532d7b9a64dc8755fd77befb39a9c0e044",
-  "size": 56759790,
-  "notes": "Guided Team shows member versions, draft overlaps and optional edit names. Review files before submitting, resolve conflicting versions and resubmit independent changes after approval. Publishers can manage editors and testers, set up the shared repository, approve, restore and release packs with GitHub write access."
+  "version": "1.13.30",
+  "tag": "featherweight-prism-v1.13.30-168462238cbe",
+  "published_at": "2026-12-16T02:08:48Z",
+  "asset": 888191198,
+  "sha256": "168462238cbe9c2ef94a17ad9f5066810086d80905b2941cc39a31756797fe36",
+  "size": 56774431,
+  "notes": "Server and Player link now stay under Team. All six team tabs remain accessible, and Back and Forward return to the selected section."
 }
