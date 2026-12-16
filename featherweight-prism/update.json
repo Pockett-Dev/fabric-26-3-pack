@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "version": "1.13.32",
-  "tag": "featherweight-prism-v1.13.32-23322546e1e8",
-  "published_at": "2026-12-16T03:28:14Z",
-  "asset": 888449563,
-  "sha256": "23322546e1e8a9eaaaf65be050fce2fd950805fee591462471cf14c8af30bbc8",
-  "size": 56784685,
-  "notes": "Featherweight automatically checks for compatible mod updates across instances at startup and hourly. Review updates in one place, or use Check again to check the whole library."
+  "version": "1.13.33",
+  "tag": "featherweight-prism-v1.13.33-b67245bb3d20",
+  "published_at": "2026-12-16T04:22:01Z",
+  "asset": 888622258,
+  "sha256": "b67245bb3d204883891c55637373665e350945ffd7b586b29b529c1ee92c0e8e",
+  "size": 56739621,
+  "notes": "Updates now shows Featherweight releases only. Look for the teal dot on your own packs and review mod updates in Content. Downloaded packs stay quiet and can be checked manually."
 }
