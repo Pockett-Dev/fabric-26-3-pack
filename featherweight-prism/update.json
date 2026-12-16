@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "version": "1.13.22",
-  "tag": "featherweight-prism-v1.13.22-ab30f5f0878f",
-  "published_at": "2026-12-15T20:11:37Z",
-  "asset": 886936342,
-  "sha256": "ab30f5f0878f1d344d824cc586a366d4bf5758dcc95ae0682450acc13cd164a6",
-  "size": 56601278,
-  "notes": "The new Updates tab puts Featherweight first with a moonlit landscape, clear update and reopen controls, and expandable release notes. Review pack and mod updates together with your own artwork. Look for the new pixel feather in the launcher, Windows icons, and setup.\n\nCompatible installations keep their Minecraft engine and sign-in configuration. Fresh installs use a credential-free engine and need an authorized Microsoft application ID for sign-in."
+  "version": "1.13.23",
+  "tag": "featherweight-prism-v1.13.23-3403eea25aeb",
+  "published_at": "2026-12-16T00:07:10Z",
+  "asset": 887789907,
+  "sha256": "3403eea25aeb6193ff7237dad24479007f20a16b146a041278b0f796aab7e280",
+  "size": 56688942,
+  "notes": "Guided sync detects local edits, lets you choose files for review and resolves overlapping changes. Find Server under Share and content types under Filters. Back and Forward stay in place. Exit from the sidebar or reopen Featherweight to restore its window.\n\nCompatible installations keep their Minecraft engine and sign-in configuration. Fresh installs use a credential-free engine and need an authorized Microsoft application ID for sign-in."
 }
