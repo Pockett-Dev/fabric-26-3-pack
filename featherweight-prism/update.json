@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "version": "1.13.24",
-  "tag": "featherweight-prism-v1.13.24-129c4d1b9918",
-  "published_at": "2026-12-16T00:18:13Z",
-  "asset": 887825463,
-  "sha256": "129c4d1b991895a593cf7d1ad6ec96affcffd8ee25f777c91b23720d94b524e4",
-  "size": 56656755,
-  "notes": "Team publishing now follows one GitHub repository, pack ID and visibility. Publishers without GitHub write access can request a release from the owner in Share > Team. Owners review requests in Activity.\n\nCompatible installations keep their Minecraft engine and sign-in configuration. Fresh installs use a credential-free engine and need an authorized Microsoft application ID for sign-in."
+  "version": "1.13.25",
+  "tag": "featherweight-prism-v1.13.25-4595a9eded06",
+  "published_at": "2026-12-16T00:31:25Z",
+  "asset": 887872182,
+  "sha256": "4595a9eded069553ca25ca274897bda026ae1a2a897d22ccd0ad6aede14192f5",
+  "size": 56643935,
+  "notes": "New packs suggest their own private GitHub repository and pack ID. Publishers can request the first release from Share > Team. Existing packs keep their links, and each team tracks its own release requests.\n\nCompatible installations keep their Minecraft engine and sign-in configuration. Fresh installs use a credential-free engine and need an authorized Microsoft application ID for sign-in."
 }
