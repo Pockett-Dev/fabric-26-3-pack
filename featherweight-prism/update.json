@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "version": "1.13.28",
-  "tag": "featherweight-prism-v1.13.28-232b7b70a5ce",
-  "published_at": "2026-12-16T00:56:09Z",
-  "asset": 887951665,
-  "sha256": "232b7b70a5ce4329d327f44175c3df7855b0596fc4faa82a3fdd0effe8520937",
-  "size": 56708828,
-  "notes": "Fresh installs and upgrades now have Microsoft sign-in built in. Sign in from the top-right account menu using your own account. Microsoft may show Prism Launcher during consent because Featherweight uses its sign-in component."
+  "version": "1.13.29",
+  "tag": "featherweight-prism-v1.13.29-217397a340c5",
+  "published_at": "2026-12-16T01:36:35Z",
+  "asset": 888090006,
+  "sha256": "217397a340c554963466f1ba6e6535532d7b9a64dc8755fd77befb39a9c0e044",
+  "size": 56759790,
+  "notes": "Guided Team shows member versions, draft overlaps and optional edit names. Review files before submitting, resolve conflicting versions and resubmit independent changes after approval. Publishers can manage editors and testers, set up the shared repository, approve, restore and release packs with GitHub write access."
 }
