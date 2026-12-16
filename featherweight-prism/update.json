@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "version": "1.13.25",
-  "tag": "featherweight-prism-v1.13.25-4595a9eded06",
-  "published_at": "2026-12-16T00:31:25Z",
-  "asset": 887872182,
-  "sha256": "4595a9eded069553ca25ca274897bda026ae1a2a897d22ccd0ad6aede14192f5",
-  "size": 56643935,
-  "notes": "New packs suggest their own private GitHub repository and pack ID. Publishers can request the first release from Share > Team. Existing packs keep their links, and each team tracks its own release requests.\n\nCompatible installations keep their Minecraft engine and sign-in configuration. Fresh installs use a credential-free engine and need an authorized Microsoft application ID for sign-in."
+  "version": "1.13.26",
+  "tag": "featherweight-prism-v1.13.26-d8a1d151e755",
+  "published_at": "2026-12-16T00:39:34Z",
+  "asset": 887898484,
+  "sha256": "d8a1d151e755f6cf467fc1994409e5fd7d37c174a2771e3294bf283f526106b6",
+  "size": 56707130,
+  "notes": "Recover approved modpack versions in Share > Team > Versions. Compare against the current pack, install a separate test copy, or propose a restore as a new reviewed version. Existing versions remain available.\n\nCompatible installations keep their Minecraft engine and sign-in configuration. Fresh installs use a credential-free engine and need an authorized Microsoft application ID for sign-in."
 }
