@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "version": "1.13.27",
-  "tag": "featherweight-prism-v1.13.27-3ebb15469a01",
-  "published_at": "2026-12-16T00:49:48Z",
-  "asset": 887931542,
-  "sha256": "3ebb15469a01ff23d7d2126b0bbbda79990ee22230ddde24bfa4f634b5d2c328",
-  "size": 56691510,
-  "notes": "Submit team changes directly from Content or Team. Filter changed files, choose what to send and use automatic draft titles. Review drafts in their own tab. Changes to unselected files no longer block submission.\n\nCompatible installations keep their Minecraft engine and sign-in configuration. Fresh installs use a credential-free engine and need an authorized Microsoft application ID for sign-in."
+  "version": "1.13.28",
+  "tag": "featherweight-prism-v1.13.28-232b7b70a5ce",
+  "published_at": "2026-12-16T00:56:09Z",
+  "asset": 887951665,
+  "sha256": "232b7b70a5ce4329d327f44175c3df7855b0596fc4faa82a3fdd0effe8520937",
+  "size": 56708828,
+  "notes": "Fresh installs and upgrades now have Microsoft sign-in built in. Sign in from the top-right account menu using your own account. Microsoft may show Prism Launcher during consent because Featherweight uses its sign-in component."
 }
