@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "version": "1.13.33",
-  "tag": "featherweight-prism-v1.13.33-b67245bb3d20",
-  "published_at": "2026-12-16T04:22:01Z",
-  "asset": 888622258,
-  "sha256": "b67245bb3d204883891c55637373665e350945ffd7b586b29b529c1ee92c0e8e",
-  "size": 56739621,
-  "notes": "Updates now shows Featherweight releases only. Look for the teal dot on your own packs and review mod updates in Content. Downloaded packs stay quiet and can be checked manually."
+  "version": "1.13.34",
+  "tag": "featherweight-prism-v1.13.34-78cad9baa00d",
+  "published_at": "2026-12-17T07:42:30Z",
+  "asset": 894640151,
+  "sha256": "78cad9baa00dbb1682b70532d70b6f31ee17b0b46af60da83ed1f2cd8abbe471",
+  "size": 56749328,
+  "notes": "Content now shows Submit changes and Team drafts only when local changes differ from the last synced team version. Reverting those edits clears the row automatically."
 }
